@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# The database is rebuilt by create_sample_db.py, so it is not stored in Git
+data/*.db
+data/*.db.tmp
+
+# Secrets: never commit keys or credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+
+# Logs
+*.log
+logs/
